@@ -1,0 +1,18 @@
+# Compiled shader outputs, build products and local data
+build/
+target/
+*.dxil
+*.pdb
+*.exe
+*.dll
+*.log
+*.dmp
+*.rpf
+*.pak
+*.bin
+*.cache
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
