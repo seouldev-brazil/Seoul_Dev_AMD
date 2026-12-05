@@ -1,0 +1,41 @@
+name: "GPU / render bug report"
+description: "Report a reproducible problem with independent graphics tests"
+title: "[GPU] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please test with synthetic scenes only. **Never attach commercial game data, proprietary shaders, leaked executables, or personal information.**
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and VRAM
+      placeholder: "AMD RX 550, 4GB"
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: Driver and Windows version
+      placeholder: "Driver version; Windows build"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce with independent code
+      placeholder: "Steps, commands, relevant shader entry points"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Test evidence
+      description: "Measured hashes, GPU timing, pass/fail; never estimated FPS"
