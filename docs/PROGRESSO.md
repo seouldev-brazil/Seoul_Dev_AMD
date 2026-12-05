@@ -22,6 +22,20 @@ Resultados relatados na sessão de desenvolvimento de 05/12, ainda não reproduz
 - `60c054e`: controle adaptativo de prefetch sob pressão de memória; seis testes de residência aprovados e compilação release concluída.
 - Estes identificadores pertencem à árvore de trabalho local, não ao histórico público atual.
 
+## Observações de execução experimental — 04/12/2026
+
+Relato do mantenedor em AMD RX 550 4 GB, Intel Core i5-8500 e 16 GB RAM, com runtime experimental local (checkpoint f056e27). Leituras instantâneas do contador na tela, não médias de benchmark:
+
+| Etapa | Resultado observado |
+|---|---|
+| Carregamento e ilustração colorida | Aproximadamente 30 FPS |
+| Créditos e imagens coloridas da introdução | Aproximadamente 4–8 FPS |
+| Trechos com tela preta | Aproximadamente 3–9 FPS |
+| Legendas | Visíveis |
+| Áudio | Reproduzido em alguns trechos, com interrupções |
+
+Houve apresentação de imagens coloridas, créditos e legendas, além de áudio intermitente. A conclusão da introdução e a entrada em gameplay 3D não foram confirmadas. Os valores são observações locais, não resultados reproduzidos pelo projeto público nem garantia de compatibilidade. Nenhum arquivo proprietário é disponibilizado.
+
 ## Limitações
 
 Não há comprovação de fallback genérico para Mesh Shaders, gameplay, compatibilidade com jogos comerciais ou ganho de FPS em jogos. Não são distribuídos arquivos proprietários, executáveis de jogos ou dumps. Os resultados sintéticos não devem ser interpretados como benchmarks de gameplay.
