@@ -1,0 +1,25 @@
+name: "Compatibility improvement"
+description: "Propose a reviewed graphics or memory optimization"
+title: "[Proposal] "
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: origin
+    attributes:
+      label: Source provenance and license
+      description: "State whether the code is original or derived; include upstream commit and notices if relevant"
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: How will this be tested?
+      description: "Independent test scene, platforms, pass/fail criteria, limitations"
+    validations:
+      required: true
